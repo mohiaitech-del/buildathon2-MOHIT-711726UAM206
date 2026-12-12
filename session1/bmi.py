@@ -31,3 +31,4 @@ if st.button("Calculate my BMI"):
     st.info(f"💡 Tip: {tip}")
     
     
+    
